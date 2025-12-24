@@ -1,0 +1,22 @@
+# dependencies
+node_modules
+
+# next build
+.next
+dist
+build
+
+# env files (never commit)
+.env
+.env.*
+*.env
+
+# logs
+*.log
+
+# caches
+.cache
+.turbo
+
+# OS
+.DS_Store
